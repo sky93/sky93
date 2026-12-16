@@ -1,46 +1,23 @@
-<div align="center">
-<img src="https://media.giphy.com/media/G1T5M0qT6ZJlu/giphy.gif" align="center" style="width: 100%" />
-</div>  
-  
+# Hi, I’m Sepehr Mohaghegh ☁️
 
-### I'm Sepehr (Means the sky ☁️), a developer based in Turkey. I love learning new things and always curious about how things work and why they work this way. I liked computers since my childhood, and started programming from 2009 and continued it professionally since 2013. Since then, I've done so many small and big projects with many challenging things.
+Sepehr means *sky* in Persian. I go by Sky.
 
-My current specializations and interests are in developing frontend and also backend of websites.
+I’m a backend and infrastructure engineer. I’ve built trading systems, blockchain indexers, and observability tools. In fintech, I’ve worked as a backend team lead and VP of Engineering.
 
-In frontend development, I've worked with ReactJS and have a good experience in creating PWAs and done a couple of successful PWA projects. When it comes to UI, I have meticulous attention to detail and possess curiosity, empathy, and passion. I even pay close attention to a single pixel on a webpage.
+I started programming in 2009. These days I’m especially drawn to Go, Linux, and database performance. I still care when two buttons are a pixel out of alignment.
 
-In backend development, I'm fluent in PHP and its related frameworks, especially Laravel. I've done many projects in PHP, mostly Laravel, and I can say I have a good experience in many concepts of it.
-From 2014, I gathered experiences in Linux servers and configuring them, mainly Ubuntu, CentOS, and Debian. Load Balancing, Nginx Caching, and MySQL clustering are the other skills that I have done in Linux.
+## Things I’ve built
 
-In general, I always oblige myself to write the best practice and scalable code, so I enjoy what I do. 😇  
-  
+- **[rpcmesh](https://github.com/sky93/rpcmesh)** routes JSON-RPC requests across multiple providers. It respects each provider’s rate limits and retries elsewhere when a node falls behind.
+- **[Airlock](https://github.com/sky93/airlock)** uses the macOS packet filter to keep traffic from falling back to a direct connection when a VPN drops. A Swift menu bar app shows what’s getting blocked.
+- **[Taskflow](https://github.com/sky93/taskflow)** runs background jobs in Go using a MySQL table as the queue. It handles locking, retries, timeouts, and graceful shutdown.
+- **[TraceSight](https://github.com/sky93/trace-sight)** brings distributed tracing to Go applications through a pluggable interface, with a Sentry driver and Fiber integration.
 
-<br/>  
+## Upstream contributions
 
+- **GoFiber** — Added [support for reusing an existing Redis client](https://github.com/gofiber/storage/pull/1680), with tests and benchmarks.
+- **PostHog** — Fixed Docker Compose settings for [recording](https://github.com/PostHog/posthog/pull/91403) and [playing back](https://github.com/PostHog/posthog/pull/91392) sessions in self-hosted deployments.
 
-## Connect with me  
-<div align="center">
-<a href="https://github.com/sky93" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://stackoverflow.com/users/2570054/sky" target="_blank">
-<img src=https://img.shields.io/badge/stackoverflow-%23F28032.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white alt=stackoverflow style="margin-bottom: 5px;" />
-</a>   
-<a href="https://t.me/sky93" target="_blank">
-<img src=https://img.shields.io/badge/telegram-%233abcfb.svg?&style=for-the-badge&logo=telegram&logoColor=white alt=telegram style="margin-bottom: 5px;" />
-</a>  
-</div>  
+---
 
-<br/>  
-
-
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=sky93&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=sky93&&style=flat-square" align="center" />
-</div>  
-
-<br />
+[Stack Overflow](https://stackoverflow.com/users/2570054/sky) · [Telegram](https://t.me/sky93)
